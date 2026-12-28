@@ -66,7 +66,7 @@ Công cụ so **số lượng** từng loại, không so vị trí, nên hãy xe
 
 | Tệp | Nội dung |
 |---|---|
-| `main.py` | Chương trình chính (giống hệt Phụ lục F của báo cáo) |
+| `main.py` | Chương trình chính |
 | `so_sanh_cung_anh.py` | So sánh ba chế độ trên cùng bộ ảnh, 5 hạt giống |
 | `danh_gia.py` | Đếm đúng / bỏ sót / thừa trên ảnh đã gán nhãn |
 | `do_fps.py` | Đo thời gian xử lý từng chế độ |
