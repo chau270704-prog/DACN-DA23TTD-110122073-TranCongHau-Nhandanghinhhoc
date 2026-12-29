@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+ket_qua/*
+!ket_qua/.gitkeep
+ket_qua_*.png
